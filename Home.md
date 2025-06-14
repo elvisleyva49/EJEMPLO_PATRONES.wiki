@@ -1,7 +1,7 @@
 # 🏫 Universidad Privada de Tacna
     ## 👨‍🎓 Integrantes:
     - Elvis Ronald Leyva Sardon
-- Brian Danilo Chite Quispe
+    - Brian Danilo Chite Quispe
     ---
     # 🚀 Proyecto: SoftMarkDown
     ---
