@@ -5,7 +5,7 @@
 ---
 # 🚀 Proyecto: SoftMarkDown
 ---
-## 📚 **Contexto**
+## 📚 Contexto
 Resumen de proyecto
 ---
 ## 📌 ¿Qué encontrarás en esta Wiki?
