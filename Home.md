@@ -6,7 +6,7 @@
 # 🚀 Proyecto: SoftMarkDown
 ---
 ## 📚 Contexto
-Resumen de proyecto
+    Resumen de proyecto
 ---
 ## 📌 ¿Qué encontrarás en esta Wiki?
 - 📖 [FD01_ORIGINAL (Mejorado)](FD01_ORIGINAL-(Mejorado))
